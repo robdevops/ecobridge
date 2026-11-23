@@ -1,9 +1,9 @@
 # EcoBridge
 
 [ecobot](https://github.com/robdevops/ecobot)'s chat features for
-[signalbot](https://github.com/robdevops/signalbot), so one bot serves
-both Signal and Telegram. ecobot-mcp keeps the readings, the alert rules
-and the charts; EcoBridge is its client, an addon of signalbot's.
+[signalbot](https://github.com/robdevops/signalbot). ecobot-mcp keeps the
+readings, the alert rules and the charts; EcoBridge is its client, an
+addon of signalbot's.
 
 ```
 /status              the station's gauges and the report

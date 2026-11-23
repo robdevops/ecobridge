@@ -7,7 +7,7 @@ ecobot (github.com/robdevops/ecobot) has two parts:
 - **ecobot-mcp:** sources, storage, alert rules and chart drawing. It's served over MCP at `:8765/mcp`.
 - **A thin Telegram bot.**
 
-EcoBridge brings that bot's features to signalbot as an addon, like GeoGuess, TriviaQuiz and SongGuess, giving one bot for both Signal and Telegram. ecobot-mcp is unchanged; EcoBridge is its client. It lives in a new repo.
+EcoBridge brings that bot's features to signalbot as an addon, like GeoGuess, TriviaQuiz and SongGuess. ecobot-mcp is unchanged; EcoBridge is its client. It lives in a new repo.
 
 **Kept:**
 
